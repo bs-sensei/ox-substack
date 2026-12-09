@@ -11,9 +11,9 @@ A single-file Org -> Substack exporter built straight into Org Export. Simple to
 #+end_src
 
 ** Usage 
-This is built primarily around my own workflow of using Zotero + Helm Bibtex + Org-Ref + Org-Cite. It uses the standard [[cite:&reddiStochasticFrankWolfeMethods2016]] style links that are then converted into superscript numbered links and footnotes with backreferences to that section of your work.
+This is built primarily around my own workflow of using Zotero + Helm Bibtex + Org-Ref + Org-Cite. It uses the standard =[[cite:&reddiStochasticFrankWolfeMethods2016]]= style links that are then converted into superscript numbered links and footnotes with backreferences to that section of your work.
 
-When you're ready to export, (at least in doom), press SPC-m-e-h-s, or whatever keybindings you need to invoke src_<elisp>{org-export-dispatch}, then look under the HTML section for the substack export keybinding. This will both convert it to an HTML file in the same folder, as well as copy the output straight to your clipboard to be pasted into the substack editor. The only thing that doesn't get exported is the title and the subtitle, so paste those in separately.
+When you're ready to export, (at least in doom), press =SPC-m-e-h-s=, or whatever keybindings you need to invoke =org-export-dispatch=, then look under the HTML section for the substack export keybinding. This will both convert it to an HTML file in the same folder, as well as copy the output straight to your clipboard to be pasted into the substack editor. The only thing that doesn't get exported is the title and the subtitle, so paste those in separately.
 
 ** Disclaimer
 This file was primarily vibe-coded and is in alpha. It works great for me on my machine and workflow, but your milage may vary. Any better emacs programmers are welcome to submit pull requests, or add modifications for their own purposes, I'd just love it if you'd star the repo if you decide to fork it or use it.
